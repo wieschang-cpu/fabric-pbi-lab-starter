@@ -1,0 +1,14 @@
+﻿供應商_LIFNR,供應商名稱,物料群組_MATKL,出貨地區代碼,進口港地區代碼,運輸方式,承諾前置天數,貿易條件_INCO1,交貨地點_INCO2,國家代碼_LAND1
+0000100001,中部電宰A,RM01,TW-CHA,,陸運,3,DAP,彰化,TW
+0000100002,雲林電宰B,RM01,TW-YUN,,陸運,3,DAP,雲林,TW
+0000100003,屏東電宰C,RM01,TW-PIF,,陸運,4,DAP,屏東,TW
+0000200001,Canada Pork Exports,RM02,CA-VAN,TW-KHH,海運,24,CIF,Vancouver,CA
+0000100004,國內屠宰場D,RM02,TW-PIF,,陸運,4,DAP,屏東,TW
+0000200002,Aus Beef Trading,RM03,AU-MEL,TW-TXG,海運,20,CIF,Melbourne,AU
+0000200003,US Wheat Milling,RM04,US-PDX,TW-TXG,海運,22,FOB,Portland,US
+0000100005,國內麵粉廠F,RM04,TW-TXG,,陸運,2,DAP,台中,TW
+0000200004,Brasil Soy Oil,RM05,BR-SSZ,TW-KHH,海運,35,FOB,Santos,BR
+0000200005,Thai Edible Oil,RM05,TH-LCH,TW-KHH,海運,12,CIF,Laem Chabang,TH
+0000100006,彰化米商G,RM06,TW-CHA,,陸運,2,DAP,彰化,TW
+0000100007,包材供應商H,PK01,TW-TAO,,陸運,5,DAP,桃園,TW
+0000100008,調味料供應商I,RM08,TW-TXG,,陸運,4,DAP,台中,TW
